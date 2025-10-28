@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- favicon -->
+    <link rel="shortcut icon" href="img/ar_logo.jpg" type="image/x-icon" />
+    <!-- script tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="src/output.css" rel="stylesheet" />
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- font-awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <style>
+    .font-ubuntu {
+      font-family: 'Ubuntu', sans-serif;
+    }
+    .font-lobster {
+      font-family: 'Lobster', sans-serif;
+    }
+    .color-purple {
+      color: #533e85;
+    }
+    .color-green1 {
+      color: #4fd3c4;
+    }
+    .color-green2 {
+      color: #488fb1;
+    }
+    .color-green3 {
+      color: #c1f8cf;
+      background-color: #c1f8cf;
+    }
+  </style>
+
+  <body>
+    <!-- navbar -->
+    <nav
+      class="sticky top-0 z-50 bg-[#533E85]/90 backdrop-blur border-b border-slate-400"
+      aria-label="Primary"
+    >
+      <!-- div pembungkus paling luar -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- untuk menu laptop -->
+        <div class="flex items-center justify-between h-14">
+          <a
+            href="#"
+            class="flex items-center text-white text-xl font-lobster tracking-widest font-semibold"
+            >Alikaahh</a
+          >
+
+          <button
+            id="hamburger"
+            class="md:hidden p-2 rounded hover:bg-[#C1F8CF] focus:outline-none focus:ring-2 focus:ring-[#488FB1]"
+            aria-expanded="false"
+            aria-controls="main-menu"
+            aria-label="Toggle menu"
+          >
+            <svg
+              id="icon-open"
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <svg
+              id="icon-close"
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6 hidden"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+
+          <div id="main-menu" class="hidden md:flex md:items-center md:gap-2">
+            <div
+              class="flex flex-col md:flex-row md:items-center md:gap-2 text-right md:text-left"
+            >
+              <a
+                href="#aboutMe"
+                class="px-3 py-2 text-[#C1F8CF] hover:text-[#488FB1] font-ubuntu font-medium"
+                >About Me</a
+              >
+              <a
+                href="#whatIDo"
+                class="px-3 py-2 text-[#C1F8CF] hover:text-[#488FB1] font-ubuntu font-medium"
+                >What I Do</a
+              >
+              <a
+                href="#portfolio"
+                class="px-3 py-2 text-[#C1F8CF] hover:text-[#488FB1] font-ubuntu font-medium"
+                >Portfolio</a
+              >
+              <a
+                href="#skill"
+                class="px-3 py-2 text-[#C1F8CF] hover:text-[#488FB1] font-ubuntu font-medium"
+                >Skills</a
+              >
+              <a
+                href="#blog"
+                class="px-3 py-2 text-[#C1F8CF] hover:text-[#488FB1] font-ubuntu font-medium"
+                >Blog</a
+              >
+              <a
+                href="#contactMe"
+                class="bg-[#4FD3C4] hover:bg-[#C1F8CF] rounded-xl px-4 py-2 font-ubuntu font-medium text-black items-center justify-center"
+                >Contact Me</a
+              >
+            </div>
+          </div>
+
+          <!-- menu untuk hp-->
+          <div
+            id="mobile-panel"
+            class="md:hidden hidden border-t border-slate-800 py-2"
+          >
+            <a
+              href="#"
+              class="block px-3 py-2 text-[#C1F8CF] hover:text-[#4FD3C4] font-ubuntu"
+              >About Me</a
+            >
+            <a
+              href="#"
+              class="block px-3 py-2 text-[#C1F8CF] hover:text-[#4FD3C4] font-ubuntu"
+              >What I Do</a
+            >
+            <a
+              href="#"
+              class="block px-3 py-2 text-[#C1F8CF] hover:text-[#4FD3C4] font-ubuntu"
+              >Portfolio</a
+            >
+            <a
+              href="#"
+              class="block px-3 py-2 text-[#C1F8CF] hover:text-[#4FD3C4] font-ubuntu"
+              >Skills</a
+            >
+            <a
+              href="#"
+              class="block px-3 py-2 text-[#C1F8CF] hover:text-[#4FD3C4] font-ubuntu"
+              >Blog</a
+            >
+            <a
+              href="#"
+              class="block bg-[#4FD3C4] hover:bg-[#C1F8CF] rounded-xl px-4 py-2 font-ubuntu font-medium text-black items-center justify-center"
+              >Contact Me</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- about me -->
+    <section id="aboutMe" class="bg-[#488FB1]">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div
+          class="order-2 lg:order-2 border-[12px] sm:border-[16px] border-[#4FD3C4] rounded-2xl shadow-2xl overflow-hidden"
+        >
+          <img src="img/foto.jpg" alt="" class="w-full h-full object-cover" />
+        </div>
+
+        <div class="order-1 lg:order-1">
+          <h1 class="font-ubuntu text-5xl font-bold leading-tight text-white">
+            Hello, I'm <span class="color-green1">Alikaa</span>
+          </h1>
+          <h2 class="font-ubuntu text-xl font-semibold text-slate-200">
+            Fullstack Developer
+          </h2>
+          <p class="mt-5 leading-relaxed text-slate-200 font-ubuntu">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste
+            reprehenderit neque quae harum cum nemo cupiditate, minima iure,
+            voluptatum accusantium asperiores provident?
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-4">
+            <a
+              href=""
+              class="inline-flex items-center justify-center rounded-lg bg-[#533e85] px-4 py-3 hover:bg-[#c1f8cf] hover:text-[#533e85] text-xl text-white"
+              ><i class="fa-brands fa-square-linkedin"></i
+            ></a>
+            <a
+              href=""
+              class="inline-flex items-center justify-center rounded-xl bg-[#533e85] px-4 py-3 hover:bg-[#c1f8cf] hover:text-[#533e85] text-xl text-white"
+              ><i class="fa-brands fa-instagram"></i></i
+            ></a>
+            <a
+              href=""
+              class="inline-flex items-center justify-center rounded-xl bg-[#533e85] px-4 py-3 hover:bg-[#c1f8cf] hover:text-[#533e85] text-xl text-white"
+              ><i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a
+              href=""
+              class="inline-flex items-center justify-center rounded-xl bg-[#533e85] px-4 py-3 hover:bg-[#c1f8cf] hover:text-[#533e85] text-xl text-white"
+              ><i class="fa-brands fa-github"></i>
+            </a>
+
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- what i do -->
+     <section id="whatIDo" class="bg-[#4fd3c4]">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 py-20 border-t border-[#488FB1]">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold font-ubuntu underline underline-offset-8 decoration-[#533e85] uppercase tracking-widest">What I Do</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="rounded-xl shadow-2xl p-6 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex items-center gap-3 mb-3">
+               
+              <!-- card 1 -->
+              <div class="w-10 h-10 grid rounded-full bg-[#4fd3c4]  place-items-center ">
+                <i class="fa-solid fa-desktop"></i>
+              </div>
+                <h3 class="text-lg font-bold font-ubuntu tracking-wider">Data Analys</h3>
+            </div>
+            <p class="font-ubuntu">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Numquam vel voluptatum nesciunt accusamus facere in eos hic optio</p>
+          </div>
+
+          <!-- card 2 -->
+          <div class="rounded-xl shadow-2xl p-6 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex items-center gap-3 mb-3">
+               
+              <div class="w-10 h-10 grid rounded-full bg-[#4fd3c4]  place-items-center">
+                <i class="fa-solid fa-mobile-screen"></i>
+              </div>
+                <h3 class="text-lg font-bold font-ubuntu tracking-wider">Mobile Developer</h3>
+            </div>
+            <p class="font-ubuntu">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Numquam vel voluptatum nesciunt accusamus facere in eos hic optio</p>
+          </div>
+
+          <!-- card 3 -->
+          <div class="rounded-xl shadow-2xl p-6 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex items-center gap-3 mb-3">
+               
+              <div class="w-10 h-10 grid rounded-full bg-[#4fd3c4]  place-items-center">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+                <h3 class="text-lg font-bold font-ubuntu tracking-wider">Web Developer</h3>
+            </div>
+            <p class="font-ubuntu">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Numquam vel voluptatum nesciunt accusamus facere in eos hic optio</p>
+          </div>
+
+        </div>
+      </div>
+     </section>
+
+     <!-- portfolio -->
+     <section id="portfolio" class="bg-[#488FB1]">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 py-20 border-t border-[#488FB1]">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold font-ubuntu underline underline-offset-8 decoration-[#533e85] uppercase tracking-widest">Portfolio</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="rounded-xl shadow-2xl p-6 bg-[#4fd3c4] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex items-center gap-3 mb-3">
+               
+              <!-- card 1 -->
+              <a href="https://tse1.mm.bing.net/th/id/OIP.n6yxZKEHfOy7vlVhKEqOoQHaHa?pid=Api&P=0&h=180" class="w-full h-auto place-items-center">
+                <img src="img/flutter.jpg" alt="" class="w-full h-full object-cover rounded-lg" />
+              </a>
+            </div>
+            <h3 class="text-lg font-semibold font-ubuntu tracking-wider text-center">Mobile App with Flutter</h3>
+            <p class="font-ubuntu text-center">membuat mobile app menggunakan flutter</p>
+          </div>
+          <div class="rounded-xl shadow-2xl p-6 bg-[#4fd3c4] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex items-center gap-3 mb-3">
+               
+              <!-- card 2 -->
+              <a href="https://tse1.mm.bing.net/th/id/OIP.n6yxZKEHfOy7vlVhKEqOoQHaHa?pid=Api&P=0&h=180" class="w-full h-auto place-items-center">
+                <img src="img/web-porto.jpg" alt="" class="w-full h-full object-cover rounded-lg" />
+              </a>
+            </div>
+            <h3 class="text-lg font-semibold font-ubuntu tracking-wider text-center">website with laravel</h3>
+            <p class="font-ubuntu text-center">membuat website menggunakan laravel</p>
+          </div>
+          <div class="rounded-xl shadow-2xl p-6 bg-[#4fd3c4] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex items-center gap-3 mb-3">
+               
+              <!-- card 3 -->
+              <a href="https://tse1.mm.bing.net/th/id/OIP.n6yxZKEHfOy7vlVhKEqOoQHaHa?pid=Api&P=0&h=180" class="w-full h-auto place-items-center">
+                <img src="img/codeigniter.jpg" alt="" class="w-full h-full object-cover rounded-lg" />
+              </a>
+            </div>
+            <h3 class="text-lg font-semibold font-ubuntu tracking-wider text-center">website with codeigniter</h3>
+            <p class="font-ubuntu text-center">membuat website menggunakan codeigniter</p>
+          </div>
+
+          </div>
+     </section>
+
+     <!-- skills -->
+     <section id="skill" class="bg-[#4fd3c4]">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 py-20 border-t border-[#488FB1]">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold font-ubuntu underline underline-offset-8 decoration-[#533e85] uppercase tracking-widest">My Skills</h2>
+        </div>
+
+        <div class="text-start mb-10">
+          <h3 class="text-xl font-bold font-ubuntu mb-3 ">Fullstack Developer</h3>
+          <p class="font-ubuntu">saya memiliki skill Fullstack sebagai berikut</p>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-6 mt-6">
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/laravel-logo.png" alt="" class="w-auto h-14 object-cover"/>
+            </div>
+          </div>
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/JavaScript-logo.png" alt="" class="w-auto h-14 object-cover"/>
+            </div>
+          </div>
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/php-logo.png" alt="" class="w-auto max-h-14 object-cover"/>
+            </div>
+          </div>
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/postman-logo.png" alt="" class="w-auto h-14 object-cover"/>
+            </div>
+          </div>
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/css-logo.png" alt="" class="w-auto h-14 object-cover"/>
+            </div>
+          </div>
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/ci-logo.png" alt="" class="w-auto h-14 object-cover"/>
+            </div>
+          </div>
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/bootstrap-logo.png" alt="" class="w-auto max-h-14 object-cover"/>
+            </div>
+          </div>
+          <div class="rounded-xl shadow-2xl p-4 bg-[#488FB1] hover:border-2 hover:border-[#533e85]" >
+            <div class="flex justify-center">
+              <img src="img/figma-logo.png" alt="" class="w-auto h-14 object-cover"/>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     </section>
+
+     <!-- blog -->
+     <section id="blog" class="bg-[#488FB1]">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 py-20 border-t border-[#488FB1]">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold font-ubuntu underline underline-offset-8 decoration-[#533e85] uppercase tracking-widest">My Blog</h2>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Blog Card -->
+      <div class="bg-[#4fd3c4] p-6 rounded-lg shadow-lg hover:shadow-4xl transition hover:border-2 hover:border-[#533e85]">
+        <div class="flex justify-center  text-sm font-semibold mb-4 grid-rows-2">
+          <div class="mr-4 text-center mt-3">
+            <p class="uppercase mb-1.5">Aug</p>
+            <div class="border justify-center flex text-[#533e85]"></div>
+            <p class="text-2xl font-bold">24</p>
+          </div>
+          <div class="mt-2">
+            <span class="text-[#533e85] font-bold">Jane Doe</span>
+            <h3 class="text-xl font-bold mb-2 text-black">Review Jasa Website</h3>
+            <p class=" mb-4 text-slate-500">Jasanya bagus, good job dan cepat</p>
+            <a href="#" class="text-[#533e85] font-medium hover:underline">Read More</a>
+          </div>
+
+        </div>
+        
+      </div>
+      <!-- Blog Card -->
+      <div class="bg-[#4fd3c4] p-6 rounded-lg shadow-lg hover:shadow-4xl transition hover:border-2 hover:border-[#533e85]">
+        <div class="flex justify-center  text-sm font-semibold mb-4 grid-rows-2">
+          <div class="mr-4 text-center mt-3">
+            <p class="uppercase mb-1.5">Aug</p>
+            <div class="border justify-center flex text-[#533e85]"></div>
+            <p class="text-2xl font-bold">24</p>
+          </div>
+          <div class="mt-2">
+            <span class="text-[#533e85] font-bold">Jane Doe</span>
+            <h3 class="text-xl font-bold mb-2 text-black">Review Jasa Website</h3>
+            <p class=" mb-4 text-slate-500">Jasanya bagus, good job dan cepat</p>
+            <a href="#" class="text-[#533e85] font-medium hover:underline">Read More</a>
+          </div>
+
+        </div>
+        
+      </div>
+      <!-- Blog Card -->
+      <div class="bg-[#4fd3c4] p-6 rounded-lg shadow-lg hover:shadow-4xl transition hover:border-2 hover:border-[#533e85]">
+        <div class="flex justify-center  text-sm font-semibold mb-4 grid-rows-2">
+          <div class="mr-4 text-center mt-3">
+            <p class="uppercase mb-1.5">Aug</p>
+            <div class="border justify-center flex text-[#533e85]"></div>
+            <p class="text-2xl font-bold">24</p>
+          </div>
+          <div class="mt-2">
+            <span class="text-[#533e85] font-bold">Jane Doe</span>
+            <h3 class="text-xl font-bold mb-2 text-black">Review Jasa Website</h3>
+            <p class=" mb-4 text-slate-500">Jasanya bagus, good job dan cepat</p>
+            <a href="#" class="text-[#533e85] font-medium hover:underline">Read More</a>
+          </div>
+
+        </div>
+        
+      </div>
+
+      
+        
+      </div>
+        </div>
+
+     </section>
+
+     <!-- contact me -->
+      <section id="contactMe" class="bg-[#4fd3c4]">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 py-20 border-t border-[#488FB1]">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold font-ubuntu underline underline-offset-8 decoration-[#533e85] uppercase tracking-widest">Contact Me</h2>
+          <p class=" font-ubuntu text-center mt-4 uppercase">Hubungi  Saya Jika ingin bekerja sama</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto bg-[#488FB1] p-8 rounded-lg shadow-lg ">
+          <form action="#" method="POST" class="space-y-6">
+            <div>
+
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                <label for="name" class="block text-sm font-medium text-white">Name</label>
+                <input type="text" id="name" name="name" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-[#533e85] focus:border-[#533e85]"/>
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-white">Email</label>
+                  <input type="email" id="email" name="email" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-[#533e85] focus:border-[#533e85]"/>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-medium text-white">Message</label>
+              <textarea id="message" name="message" rows="4" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-[#533e85] focus:border-[#533e85]"></textarea>
+            </div>
+            <div>
+              <button type="submit" class=" bg-[#533e85] hover:bg-[#c1f8cf] hover:text-black text-white font-medium py-3 px-5 rounded-md">Send Message</button>
+            </div>
+
+            
+          </form>
+        </div>
+        </div>  
+      </section>
+
+      <!-- footer -->
+      <footer class="bg-[#533e85] text-white py-6">
+        <div class="container mx-auto px-6 md:px-12">
+          <div class="grid md:grid-cols-3 gap-10">
+
+            <!-- column 1 -->
+            <div>
+              <a href="#" class="flex items-center text-white text-3xl font-lobster tracking-widest font-semibold mb-8">Alikaahh</a>
+              <div class="flex justify-between gap-8">
+                <ul>
+                  <li>
+                  <a href="#" class="inline gap-2"><i class="fa-solid fa-square-phone"></i>+6281-2345-6782</a>
+                  </li>
+                  <li>
+                  <a href="#" class="inline"><i class="fa-solid fa-envelope"></i>alikaaahhh14@gmail.com</a>
+                  </li>
+
+                  <li><a href="#" class="inline"><i class="fa-solid fa-location-dot"></i></a>Jl. sama kamu nya kapan no.14 peundeuy jawa barat indonesia</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- column 2 -->
+            <!-- map -->
+             
+            <div class="embed-map-fixed">
+              <div class="embed-map-container"><iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=250&height=150&hl=en&q=cibarusah&t=k&z=14&ie=UTF8&iwloc=B&output=embed"></iframe><a href="https://map-embed.org" style="font-size:2px!important;color:gray!important;position:absolute;bottom:0;left:0;z-index:1;max-height:10px;overflow:hidden">google maps generator</a><a href="https://heygames.org" style="font-size:2px!important;color:gray!important;position:absolute;bottom:0;left:0;z-index:1;max-height:10px;overflow:hidden">HeyGames</a><a href="https://cartoongames.io" style="font-size:2px!important;color:gray!important;position:absolute;bottom:0;left:0;z-index:1;max-height:10px;overflow:hidden">Cartoon Games</a>
+              </div>
+              <style>.embed-map-fixed{position:relative;text-align:right;width:250px;height:150px;}.embed-map-container{overflow:hidden;background:none!important;width:250px;height:150px;}.embed-map-frame{width:250px!important;height:150px!important;}
+              </style>
+            </div>
+            <!-- end map -->  
+             
+            <!-- column 3 -->
+             <div>
+               <div>
+                <h3 class="text-xl font-bold font-ubuntu mb-4">Menu</h3>
+                <ul>
+                  <li class="text-lg">About Me</li>
+                  <li class="text-lg">What I Do</li>
+                  <li class="text-lg">Portfolio</li>
+                  <li class="text-lg">Skills</li>
+                  <li class="text-lg">Blog</li>
+                </ul>
+              </div>
+               
+
+            </div>
+          
+            
+          </div>
+          <div class="max-w-7xl mx-auto px-4 md:px-8 text-center mt-10">
+            <p class="font-ubuntu">&copy; 2025 Alikaa. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+
+    <!-- script -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      const reduceMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+      ).matches
+      AOS.init({
+        duration: reduceMotion ? 0 : 600,
+        once: true
+      })
+
+      const btn = document.getElementById('hamburger')
+      const iconOpen = document.getElementById('icon-open')
+      const iconClose = document.getElementById('icon-close')
+      const menu = document.getElementById('main-menu')
+      const panel = document.getElementById('mobile-panel')
+
+      btn?.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true'
+        btn.setAttribute('aria-expanded', String(!expanded))
+        iconOpen.classList.toggle('hidden')
+        iconClose.classList.toggle('hidden')
+        panel.classList.toggle('hidden')
+      })
+
+      panel?.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          btn.setAttribute('aria-expanded', 'false')
+          iconOpen.classList.remove('hidden')
+          iconClose.classList.add('hidden')
+          panel.classList.add('hidden')
+        })
+      })
+    </script>
+  </body>
+</html>
